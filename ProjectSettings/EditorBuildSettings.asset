@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/01.Scenes/MainScene.unity
     guid: d87d2fc081e3e2d4f9e9082a4bf587d5
+  - enabled: 1
+    path: Assets/01.Scenes/EndingScene.unity
+    guid: d4109aaabaaa10f41983e2dcfe23d8d8
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 53f77f2f365b65c429743c662a553fdc, type: 3}
   m_UseUCBPForAssetBundles: 0

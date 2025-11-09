@@ -30,7 +30,7 @@ public class FadeTransition : MonoBehaviour
         StartCoroutine(FadeOutAndLoad(sceneName));
     }
 
-    private IEnumerator FadeOutAndLoad(string sceneName)
+    public IEnumerator FadeOutAndLoad(string sceneName)
     {
         _isTransitioning = true;
         
